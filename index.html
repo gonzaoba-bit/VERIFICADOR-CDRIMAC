@@ -1,0 +1,865 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VALIDADOR CD RÍMAC</title>
+<link rel="icon" href="data:image/webp;base64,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">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: herramienta de trabajo, clara y directa, para clientes y resolutores.
+   IDEA: una hoja de control de reclamos del almacén: sello, ticket, evidencia.
+   PICTURE: el propio formulario / tabla de control es la imagen; alarmas en rojo.
+   COLOUR and TYPE: petróleo profundo #0b4f6c dominante, blanco, rojo alarma #d62839; Archivo + Inter.
+   LAYOUT: banda de título, una columna para el cliente, pestañas + tabla para el resolutor. */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0d1418);--bg2:light-dark(#eef4f7,#152129);--ink:light-dark(#10202a,#e8f0f4);--mut:light-dark(#4e6370,#9db2bf);
+--pri:light-dark(#0b4f6c,#5fb3d6);--priInk:light-dark(#ffffff,#05202c);--band:light-dark(#0b4f6c,#0a2e3e);--line:light-dark(#d4e0e6,#263843);
+--red:light-dark(#d62839,#ff6b78);--redBg:light-dark(#fde8ea,#3a1519);--amb:light-dark(#a15c00,#ffb35c);--ambBg:light-dark(#fff3df,#33240f);
+--ok:light-dark(#1d7a46,#6fd39a);--okBg:light-dark(#e4f5ea,#12301f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;line-height:1.1;margin:0;text-wrap:balance}
+.band{padding:clamp(20px,3vw,40px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header{background:var(--band);color:#fff}
+header .wrap{display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+header h1{font-size:clamp(28px,5vw,46px);font-weight:800;letter-spacing:.01em}
+header p{margin:4px 0 0;color:#cfe3ec;font-size:15px}
+.brand{display:flex;gap:16px;align-items:center}
+.logo{width:clamp(56px,8vw,84px);height:clamp(56px,8vw,84px);border-radius:16px;background:#fff;padding:4px;flex:none;box-shadow:0 2px 10px rgba(0,0,0,.25)}
+.hdr-r{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.pill{display:inline-flex;align-items:center;gap:6px;border-radius:99px;padding:3px 10px;font-size:13px;font-weight:600;white-space:nowrap}
+header .pill{background:rgba(255,255,255,.14);color:#fff}
+.btn{font:600 15px Inter,sans-serif;min-height:44px;padding:0 18px;border-radius:10px;border:1.5px solid var(--pri);background:var(--pri);color:var(--priInk);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px}
+.btn.sec{background:transparent;color:var(--pri)}
+.btn.dan{background:var(--red);border-color:var(--red);color:#fff}
+.btn.sm{min-height:36px;padding:0 12px;font-size:14px}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+header .btn.sec{color:#fff;border-color:rgba(255,255,255,.6)}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--amb);outline-offset:2px}
+input,select,textarea{font:16px Inter,sans-serif;min-height:44px;padding:8px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);width:100%}
+textarea{min-height:80px}
+label{font-weight:600;font-size:14px;display:block;margin:0 0 6px}
+.f{margin-bottom:16px}
+.muted{color:var(--mut);font-size:14px}
+.card{background:var(--bg);border:1.5px solid var(--line);border-radius:14px;padding:20px}
+.hide{display:none!important}
+/* login */
+.login{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:20px;max-width:900px;margin:0 auto}
+.login .card h2{font-size:24px;margin-bottom:6px}
+.login .card p{margin:0 0 16px}
+.role-ic{width:56px;height:56px;margin-bottom:12px}
+/* cliente */
+.col{max-width:640px;margin:0 auto}
+.steps{display:flex;gap:8px;margin-bottom:18px;flex-wrap:wrap}
+.steps span{flex:1 1 0;padding:8px 10px;border-radius:8px;background:var(--bg2);font-size:13px;font-weight:600;color:var(--mut);text-align:center;min-width:90px}
+.steps span.on{background:var(--pri);color:var(--priInk)}
+.tk{display:grid;gap:4px;background:var(--bg2);border-radius:12px;padding:14px 16px;margin-bottom:18px;font-size:15px}
+.tk b{font-family:Archivo,sans-serif}
+.itm{display:grid;grid-template-columns:minmax(0,1fr) 110px 44px;gap:8px;margin-bottom:8px;align-items:end}
+.ph{display:grid;grid-template-columns:120px minmax(0,1fr);gap:14px;align-items:center;border:1.5px dashed var(--line);border-radius:12px;padding:12px;margin-bottom:12px}
+.ph .thumb{width:120px;height:90px;border-radius:8px;background:var(--bg2);display:grid;place-items:center;overflow:hidden;color:var(--mut);font-size:12px;text-align:center}
+.ph .thumb img{width:100%;height:100%;object-fit:cover}
+.ph.ok{border-style:solid;border-color:var(--ok)}
+.big-ok{font-size:64px;line-height:1;color:var(--ok)}
+/* resolutor */
+.tabs{display:flex;gap:4px;border-bottom:2px solid var(--line);margin-bottom:20px;overflow-x:auto}
+.tabs button{flex:none;font:600 15px Inter,sans-serif;background:none;border:0;padding:12px 16px;color:var(--mut);cursor:pointer;border-bottom:3px solid transparent;margin-bottom:-2px;white-space:nowrap;min-height:44px}
+.tabs button.on{color:var(--pri);border-color:var(--pri)}
+.tabs .n{background:var(--red);color:#fff;border-radius:99px;padding:0 7px;font-size:12px;margin-left:4px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:12px;margin-bottom:20px}
+.kpi{background:var(--bg2);border-radius:12px;padding:14px 16px}
+.kpi b{display:block;font:800 clamp(26px,4vw,34px)/1.1 Archivo,sans-serif}
+.kpi span{font-size:13px;color:var(--mut)}
+.kpi.al b{color:var(--red)}
+.drop{border:2px dashed var(--pri);border-radius:14px;padding:22px;text-align:center;background:var(--bg2);cursor:pointer;margin-bottom:14px}
+.drop.over{background:var(--ambBg)}
+.prog{height:10px;background:var(--line);border-radius:99px;overflow:hidden;margin:10px 0}
+.prog i{display:block;height:100%;background:var(--pri);width:0;transition:width .2s}
+.sum{border-radius:12px;padding:14px 16px;background:var(--okBg);margin-bottom:14px;font-size:15px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:12px}
+.toolbar input{flex:1 1 240px;width:auto}.toolbar select{flex:0 1 220px;width:auto}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th{text-align:left;font-size:12px;color:var(--mut);font-weight:600;padding:8px;border-bottom:2px solid var(--line);white-space:nowrap}
+td{padding:8px;border-bottom:1px solid var(--line);vertical-align:top}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.alarm td{background:var(--redBg)}
+tr.alarm td:first-child{box-shadow:inset 4px 0 0 var(--red)}
+.tag{display:inline-block;border-radius:6px;padding:1px 7px;font-size:12px;font-weight:600;white-space:nowrap;margin:1px 2px 1px 0}
+.t-red{background:var(--red);color:#fff}.t-amb{background:var(--ambBg);color:var(--amb)}.t-ok{background:var(--okBg);color:var(--ok)}.t-mut{background:var(--bg2);color:var(--mut)}
+.acts{white-space:nowrap}
+.acts button{background:none;border:0;color:var(--pri);font:600 13px Inter,sans-serif;cursor:pointer;padding:6px;min-height:32px}
+.acts button.d{color:var(--red)}
+.pager{display:flex;gap:10px;align-items:center;justify-content:flex-end;margin-top:10px;flex-wrap:wrap}
+.grp{border:1.5px solid var(--red);border-radius:14px;padding:16px;margin-bottom:14px}
+.grp.rev{border-color:var(--line);opacity:.8}
+.grp h3{font-size:18px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.grp .ctl{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr) auto;gap:8px;margin-top:10px}
+.ev{display:grid;grid-template-columns:88px minmax(0,1fr) auto;gap:14px;align-items:center;border:1.5px solid var(--line);border-radius:14px;padding:12px;margin-bottom:10px;cursor:pointer;background:var(--bg)}
+.ev:hover{border-color:var(--pri)}
+.ev .th{width:88px;height:66px;border-radius:8px;background:var(--bg2);overflow:hidden}
+.ev .th img{width:100%;height:100%;object-fit:cover}
+.sec-t{font-size:20px;margin:26px 0 10px}
+/* modal */
+.ov{position:fixed;inset:0;background:rgba(5,20,28,.6);display:grid;place-items:center;padding:16px;z-index:50}
+.md{background:var(--bg);border-radius:16px;max-width:760px;width:100%;max-height:92vh;overflow:auto;padding:22px}
+.md h2{font-size:22px;margin-bottom:12px}
+.md .btns{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap;margin-top:16px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:0 14px}
+video,.md canvas{width:100%;border-radius:10px;background:#000;max-height:60vh}
+.photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px}
+.photos figure{margin:0}.photos img{width:100%;border-radius:10px;border:1px solid var(--line)}
+.photos figcaption{font-size:13px;color:var(--mut)}
+.err{background:var(--redBg);color:var(--red);border-radius:10px;padding:10px 14px;font-weight:600;font-size:14px;margin:10px 0}
+.warn{background:var(--ambBg);color:var(--amb);border-radius:10px;padding:10px 14px;font-size:14px;margin:10px 0}
+#toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:10px;font-weight:600;z-index:60;max-width:90vw}
+.pick{display:grid;gap:2px;width:100%;text-align:left;background:var(--bg2);border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:8px;font:15px Inter,sans-serif;color:var(--ink);cursor:pointer;min-height:44px}
+.pick:hover,.pick:focus-visible{border-color:var(--pri)}
+.bars{display:grid;gap:10px}
+.bar{display:grid;grid-template-columns:minmax(0,180px) minmax(0,1fr) 56px;gap:10px;align-items:center;font-size:14px}
+.bar .lb{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bar .tr{display:flex;height:22px;border-radius:6px;overflow:hidden;background:var(--bg2)}
+.bar .tr i{display:block;height:100%}
+.bar .v{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+.c-ok{background:var(--ok)}.c-amb{background:var(--amb)}.c-red{background:var(--red)}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--mut);margin-bottom:10px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.dgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:16px}
+.dgrid .card h3{font-size:18px;margin-bottom:12px}
+.kpi.ok b{color:var(--ok)}.kpi.amb b{color:var(--amb)}
+.cmp td.dif{font-weight:700}.cmp td.dif.bad{color:var(--red)}.cmp td.dif.good{color:var(--ok)}
+.stbtn{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.stbtn button.on{outline:3px solid var(--ink);outline-offset:2px}
+@media(max-width:600px){
+ .bar{grid-template-columns:minmax(0,1fr) 48px}.bar .tr{grid-column:1/-1;grid-row:2}
+ .md{padding:16px;max-height:96vh}.ov{padding:6px}
+ .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
+ header h1{font-size:24px}.brand{gap:12px}
+ .hdr-r{width:100%}
+ .toolbar select,.toolbar input{flex:1 1 100%}
+ .stbtn{grid-template-columns:1fr}
+ .steps{gap:4px;flex-wrap:nowrap}.steps span{min-width:0;font-size:11px;padding:6px 2px}
+
+ table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut);font-size:12px}.stack td:empty{display:none}
+ .stack tr.alarm td:first-child{box-shadow:none}.stack tr.alarm{box-shadow:inset 4px 0 0 var(--red)}
+ .grp .ctl{grid-template-columns:1fr}
+ .ev{grid-template-columns:64px minmax(0,1fr)}.ev .th{width:64px;height:52px}.ev>div:last-child{grid-column:1/-1}
+ .ph{grid-template-columns:90px minmax(0,1fr)}.ph .thumb{width:90px;height:70px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="band"><div class="wrap">
+ <div class="brand"><img class="logo" alt="Logo Validador CD Rímac" src="data:image/webp;base64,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"><div><h1>VALIDADOR CD RÍMAC</h1><p>Evidencias de producto en mal estado por ticket</p></div></div>
+ <div class="hdr-r"><span class="pill" id="modo">Conectando…</span><span class="pill hide" id="rol"></span><button class="btn sec sm hide" id="salir">Salir</button></div>
+</div></header>
+
+<main class="band"><div class="wrap">
+
+<!-- LOGIN -->
+<section id="vLogin">
+ <div class="login">
+  <form class="card" data-role="cliente">
+   <svg class="role-ic" viewBox="0 0 56 56" aria-hidden="true"><rect x="4" y="10" width="48" height="36" rx="8" fill="var(--bg2)"/><rect x="14" y="4" width="10" height="10" rx="3" fill="var(--pri)"/><circle cx="28" cy="28" r="11" fill="none" stroke="var(--pri)" stroke-width="4"/><circle cx="28" cy="28" r="4" fill="var(--pri)"/></svg>
+   <h2>Soy cliente</h2>
+   <p class="muted">Registre las botellas en mal estado de su ticket y tome las fotos de evidencia.</p>
+   <div class="f"><label for="pwC">Clave de acceso de cliente</label><input id="pwC" type="password" autocomplete="current-password" required></div>
+   <div class="err hide"></div>
+   <button class="btn" type="submit">Ingresar</button>
+  </form>
+  <form class="card" data-role="resolutor">
+   <svg class="role-ic" viewBox="0 0 56 56" aria-hidden="true"><rect x="8" y="4" width="40" height="48" rx="6" fill="var(--bg2)"/><rect x="16" y="14" width="24" height="4" rx="2" fill="var(--pri)"/><rect x="16" y="24" width="24" height="4" rx="2" fill="var(--pri)"/><rect x="16" y="34" width="14" height="4" rx="2" fill="var(--red)"/><circle cx="42" cy="42" r="9" fill="var(--pri)"/><path d="M38 42l3 3 5-6" stroke="#fff" stroke-width="2.5" fill="none"/></svg>
+   <h2>Resolutor – editor</h2>
+   <p class="muted">Cargue y consolide la base, revise alarmas de duplicados y valide evidencias.</p>
+   <div class="f"><label for="pwR">Clave de resolutor</label><input id="pwR" type="password" autocomplete="current-password" required></div>
+   <div class="err hide"></div>
+   <button class="btn" type="submit">Ingresar</button>
+  </form>
+ </div>
+</section>
+
+<!-- CLIENTE -->
+<section id="vCli" class="hide"><div class="col">
+ <div class="steps"><span data-s="1">1. Ticket</span><span data-s="2">2. Cuestionario</span><span data-s="3">3. Fotos</span><span data-s="4">4. Listo</span></div>
+
+ <form id="cStep1" class="card">
+  <h2 style="font-size:26px;margin-bottom:6px">Busque su reclamo</h2>
+  <p class="muted" style="margin-top:0">Escriba su código de cliente, su nombre o su número de ticket.</p>
+  <div class="f"><label for="cTicket">Código de cliente, nombre o ticket</label><input id="cTicket" autocomplete="off" required placeholder="Ej. 11786346 o Yaranga Castro"></div>
+  <div class="err hide" id="c1err"></div>
+  <button class="btn" type="submit" style="width:100%">Buscar</button>
+  <div id="cRes" style="margin-top:16px"></div>
+ </form>
+
+ <form id="cStep2" class="card hide">
+  <div class="tk" id="cTk"></div>
+  <h2 style="font-size:22px;margin-bottom:12px">¿Cuántas botellas están en mal estado?</h2>
+  <div id="cItems"></div>
+  <button type="button" class="btn sec sm" id="cAdd">+ Agregar otra presentación</button>
+  <div class="f" style="margin-top:16px"><label for="cTel">Teléfono de contacto (opcional)</label><input id="cTel" inputmode="tel" autocomplete="tel"></div>
+  <div class="f"><label for="cCom">Comentario (opcional)</label><textarea id="cCom" maxlength="500"></textarea></div>
+  <div class="err hide" id="c2err"></div>
+  <div style="display:flex;gap:10px;flex-wrap:wrap"><button type="button" class="btn sec" data-back="1">Atrás</button><button class="btn" type="submit">Continuar a las fotos</button></div>
+ </form>
+
+ <form id="cStep3" class="card hide">
+  <h2 style="font-size:22px;margin-bottom:6px">Tome las fotos ahora</h2>
+  <p class="muted" style="margin-top:0">Las fotos deben tomarse con la cámara en este momento. No se aceptan imágenes antiguas de la galería.</p>
+  <div class="ph" id="phFac"><div class="thumb">Sin foto</div><div><b>Foto de la factura</b><div class="muted">Que se lea el número de factura.</div><button type="button" class="btn sm" data-cap="fac" style="margin-top:8px">Tomar foto</button></div></div>
+  <div class="ph" id="phBot"><div class="thumb">Sin foto</div><div><b>Foto real de las botellas</b><div class="muted">Todas las botellas reportadas en una foto.</div><button type="button" class="btn sm" data-cap="bot" style="margin-top:8px">Tomar foto</button></div></div>
+  <div class="ph" id="phBot2"><div class="thumb">Opcional</div><div><b>Foto adicional de botellas</b><div class="muted">Opcional, por ejemplo un acercamiento del daño.</div><button type="button" class="btn sec sm" data-cap="bot2" style="margin-top:8px">Tomar foto</button></div></div>
+  <div class="err hide" id="c3err"></div>
+  <div class="prog hide" id="cProg"><i></i></div>
+  <div style="display:flex;gap:10px;flex-wrap:wrap"><button type="button" class="btn sec" data-back="2">Atrás</button><button class="btn" type="submit" id="cSend">Enviar evidencias</button></div>
+ </form>
+
+ <div id="cStep4" class="card hide" style="text-align:center">
+  <div class="big-ok">✓</div>
+  <h2 style="font-size:26px;margin:8px 0">Evidencias enviadas</h2>
+  <p id="cDone" class="muted"></p>
+  <button class="btn" id="cNew">Registrar otro ticket</button>
+ </div>
+</div></section>
+
+<!-- RESOLUTOR -->
+<section id="vRes" class="hide">
+ <div class="tabs" role="tablist">
+  <button data-t="dash" class="on">Dashboard</button><button data-t="base">Base</button><button data-t="alarmas">Alarmas <span class="n hide" id="nAl"></span></button><button data-t="evid">Evidencias <span class="n hide" id="nEv"></span></button><button data-t="ajustes">Ajustes</button>
+ </div>
+
+ <div data-p="dash">
+  <div class="toolbar"><select id="dMes" aria-label="Periodo"></select><button class="btn sm" id="expX">Exportar Excel</button></div>
+  <div class="kpis" id="dKpi"></div>
+  <div class="legend"><span><i class="c-ok"></i>Validado (caso real)</span><span><i class="c-amb"></i>Pendiente de validar</span><span><i class="c-red"></i>Falso</span></div>
+  <div class="dgrid">
+   <div class="card"><h3>Por supervisor</h3><div class="bars" id="dSup"></div></div>
+   <div class="card"><h3>Por empresa de transporte</h3><div class="bars" id="dEmp"></div></div>
+   <div class="card"><h3>Botellas por presentación</h3><div class="bars" id="dPres"></div></div>
+   <div class="card"><h3>Por ruta</h3><div class="bars" id="dRuta"></div></div>
+  </div>
+ </div>
+
+ <div data-p="base" class="hide">
+  <div class="kpis" id="kpis"></div>
+  <div class="drop" id="drop" tabindex="0" role="button"><b>Cargar base (.xlsx, .xls o .csv)</b><div class="muted">Arrastre el archivo o haga clic. Se consolida con lo ya cargado: no se borra nada; los registros iguales se actualizan.</div></div>
+  <input type="file" id="fBase" accept=".xlsx,.xls,.csv" class="hide">
+  <div id="upState"></div>
+  <div class="toolbar">
+   <input id="q" type="search" placeholder="Buscar ticket, cliente, factura, POC, ruta…" aria-label="Buscar">
+   <select id="flt" aria-label="Filtro"><option value="">Todos los registros</option><option value="al">Solo alarmas de duplicado</option><option value="ev">Con evidencia</option><option value="noev">Sin evidencia</option></select>
+   <button class="btn sec sm" id="nuevo">+ Registro</button><button class="btn sec sm" id="exp">Exportar Excel</button>
+  </div>
+  <div class="scroll"><table class="stack" id="tb"><thead><tr><th>Ticket</th><th>Cliente</th><th>POC ID</th><th>Factura</th><th>Material</th><th>Unid.</th><th>Supervisor</th><th>Ruta</th><th>Estado</th><th></th></tr></thead><tbody></tbody></table></div>
+  <div class="pager"><span class="muted" id="pgInfo"></span><button class="btn sec sm" id="pgPrev">Anterior</button><button class="btn sec sm" id="pgNext">Siguiente</button></div>
+  <h3 class="sec-t">Cargas realizadas</h3>
+  <div class="scroll"><table class="stack" id="tbL"><thead><tr><th>Fecha</th><th>Archivo</th><th>Filas</th><th>Nuevos</th><th>Actualizados</th><th></th></tr></thead><tbody></tbody></table></div>
+  <div style="margin-top:18px"><button class="btn dan sm" id="vaciar">Vaciar toda la base</button></div>
+ </div>
+
+ <div data-p="alarmas" class="hide">
+  <div class="toolbar"><select id="aFlt" aria-label="Filtro alarmas"><option value="p">Pendientes de revisar</option><option value="">Todas</option></select><span class="muted">Posible duplicado = misma factura + mismo código de cliente (POC ID) + misma cantidad en más de un registro.</span></div>
+  <div id="alList"></div>
+  <h3 class="sec-t">Alarmas en evidencias</h3>
+  <div id="alEv"></div>
+ </div>
+
+ <div data-p="evid" class="hide">
+  <div class="toolbar"><input id="eq" type="search" placeholder="Buscar ticket o cliente" aria-label="Buscar evidencias"><select id="eFlt" aria-label="Estado"><option value="">Todos los estados</option><option value="Pendiente">Pendiente de validar</option><option value="Validado">Validado (caso real)</option><option value="Falso">Falso</option></select></div>
+  <div id="evList"></div>
+ </div>
+
+ <div data-p="ajustes" class="hide">
+  <div class="grid2" style="max-width:760px">
+   <form class="card" id="fPw"><h2 style="font-size:20px;margin-bottom:12px">Cambiar claves</h2>
+    <div class="f"><label for="nPwC">Nueva clave de cliente</label><input id="nPwC" type="text" autocomplete="off" placeholder="Dejar vacío para no cambiar"></div>
+    <div class="f"><label for="nPwR">Nueva clave de resolutor</label><input id="nPwR" type="text" autocomplete="off" placeholder="Dejar vacío para no cambiar"></div>
+    <button class="btn" type="submit">Guardar claves</button>
+    <p class="muted" id="pwInfo"></p>
+   </form>
+   <div class="card"><h2 style="font-size:20px;margin-bottom:12px">Almacenamiento</h2><p id="stInfo" class="muted" style="margin:0"></p></div>
+  </div>
+ </div>
+</section>
+</div></main>
+
+<div id="ovHost"></div>
+<div id="toast" class="hide" role="status"></div>
+<input type="file" id="fCam" accept="image/*" capture="environment" class="hide">
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+<script>
+{
+/* ======== CONFIGURACIÓN FIREBASE (recomendado para GitHub Pages) ========
+   Pegue aquí el objeto firebaseConfig de su proyecto (Configuración del proyecto > Tus apps > Web).
+   fotosEn: 'firestore' guarda las fotos comprimidas dentro de Firestore (plan gratuito Spark).
+            'storage' usa Cloud Storage (requiere plan Blaze). Vea GUIA.md. */
+const FIREBASE = {
+ apiKey: 'AIzaSyCP8aXzeEIS6I1goOP96yC0TwopzdBtQJ4',
+ authDomain: 'validador-cd-rimac.firebaseapp.com',
+ projectId: 'validador-cd-rimac',
+ storageBucket: 'validador-cd-rimac.firebasestorage.app',
+ messagingSenderId: '1032988595755',
+ appId: '1:1032988595755:web:bcd0309a76a6785cd8bc6e',
+ fotosEn: 'firestore'
+};
+
+/* ======== CONFIGURACIÓN ALTERNATIVA: SUPABASE ========
+   Para publicar en un hosting propio (Netlify, GitHub Pages, etc.) con datos compartidos,
+   complete la URL y la clave "anon" de su proyecto Supabase. Vea GUIA.md. */
+const SUPABASE = { url: '', key: '', bucket: 'evidencias' };
+
+const PRES = ['CRISTAL 1000ML RT','CRISTAL 650ML RT','CUSQ NEGRA 620ML RT','CUSQ TRIGO 310ML RT','CUSQ TRIGO 620ML RT','CUSQUEÑA DORADA 620 RT','GOLDEN 650ML RT','PILSEN CALLAO 305ML RT','PILSEN CALLAO 630ML RT','PILSEN CALLAO FRESH 305ML RT'];
+const DEF_PW = { cliente: 'CLIENTE2026', resolutor: 'RESOLUTOR2026' };
+const MAX_AGE_MIN = 15; // antigüedad máxima aceptada de una foto
+const FIELDS = [
+ ['canal','Canal',['BEESCARECHANNEL','CANAL']],
+ ['sku','SKU',['SKUFINAL','SKU']],
+ ['unid','Unidades reportadas',['UNIDADESREPORTADAS','~UNIDADES']],
+ ['ticket','ID del ticket',['IDDELTICKET','TICKET','~TICKETID']],
+ ['centro','Centro',['CENTRO']],
+ ['poc','POC ID (cliente)',['POCID','CODIGOCLIENTE','CODCLIENTE']],
+ ['fTicket','Fecha ticket',['~TICKETCREADO']],
+ ['fRecep','Fecha recepción',['~RECIBIO']],
+ ['gerencia','Gerencia',['GERENCIA']],
+ ['material','Detalle material',['DETALLEMATER','~DETALLEMAT','MATERIAL']],
+ ['precio','Precio unit.',['TOTAL','PRECIO']],
+ ['valor','Valor',['VALOR']],
+ ['relacion','Relación',['RELACION']],
+ ['factura','Factura',['REFERNCIA','REFERENCIA','FACTURA','~NROFACTURA']],
+ ['fFactura','Fecha factura',['FECHA','FECHAFACTURA']],
+ ['serie','Serie',['SERIE']],
+ ['ruta','Ruta',['RUTA']],
+ ['empresa','Empresa',['EMPRESA']],
+ ['zona','Zona',['ZONA']],
+ ['supervisor','Supervisor',['SUPERVISOR']],
+ ['cliente','Cliente',['CLIENTE','NOMBRECLIENTE']]
+];
+const REQ = ['ticket','poc','factura','unid'];
+
+/* ---------- utilidades ---------- */
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm = s => String(s ?? '').normalize('NFD').replace(/[̀-ͯ]/g,'').toUpperCase().replace(/[^A-Z0-9]/g,'');
+const sid = s => String(s ?? '').trim().replace(/[^A-Za-z0-9_\-.~:@+]/g,'_').slice(0,180) || '_';
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+const pad = n => String(n).padStart(2,'0');
+const today = d => `${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+const fmtDT = iso => { if(!iso) return ''; const d = new Date(iso); return isNaN(d) ? esc(iso) : `${pad(d.getDate())}/${pad(d.getMonth()+1)}/${d.getFullYear()} ${pad(d.getHours())}:${pad(d.getMinutes())}`; };
+const dupKey = r => `${norm(r.factura)}|${String(r.poc ?? '').trim()}|${Number(r.unid) || 0}`;
+function toast(m){ const t = $('#toast'); t.textContent = m; t.classList.remove('hide'); clearTimeout(toast.t); toast.t = setTimeout(() => t.classList.add('hide'), 3500); }
+async function hash(s){
+ try { const b = await crypto.subtle.digest('SHA-256', new TextEncoder().encode('vcd:' + s)); return [...new Uint8Array(b)].map(x => x.toString(16).padStart(2,'0')).join(''); }
+ catch { let h = 2166136261; for (const c of 'vcd:' + s) { h ^= c.charCodeAt(0); h = Math.imul(h, 16777619); } return 'f' + (h >>> 0).toString(16); }
+}
+function ss(k, v){ try { if (v === undefined) return sessionStorage.getItem(k); if (v === null) sessionStorage.removeItem(k); else sessionStorage.setItem(k, v); } catch {} return null; }
+
+/* ---------- almacenamiento (3 modos) ---------- */
+let S = null;
+async function retry(fn){
+ for (let i = 0; ; i++) {
+  try { return await fn(); }
+  catch (e) { if (i < 4 && (e?.code === 'resource_exhausted' || e?.code === 'unavailable')) { await sleep(1200 * (i + 1) + Math.random() * 400); continue; } throw e; }
+ }
+}
+function artifactStore(db, assets){
+ return {
+  mode: 'artifact', label: 'Base compartida (Claude)',
+  info: 'Los datos y fotos se guardan en la base de datos de este artifact de Claude y los ve todo el que tenga acceso al link. Para escribir, la persona debe tener acceso de Editor (o Colaborador en planes de equipo).',
+  async all(col){ const out = []; let last = null;
+   for (;;) { let q = db.collection(col); if (last !== null) q = q.where('_k', '>', last); q = q.orderBy('_k').limit(1000);
+    const s = await retry(() => q.get()); s.docs.forEach(d => out.push({ ...d.data(), _k: d.id }));
+    if (s.size < 1000) break; last = out[out.length - 1]._k; }
+   return out; },
+  async query(col, f, v){ const s = await retry(() => db.collection(col).where(f, '==', v).get()); return s.docs.map(d => ({ ...d.data(), _k: d.id })); },
+  async get(col, id){ const s = await retry(() => db.collection(col).doc(id).get()); return s.exists ? { ...s.data(), _k: id } : null; },
+  async put(col, id, data){ await retry(() => db.collection(col).doc(id).set({ ...data, _k: id })); },
+  async putMany(col, items, onp){ let i = 0; for (const it of items) { await this.put(col, it._k, it); onp?.(++i, items.length); await sleep(40); } },
+  async del(col, id){ await retry(() => db.collection(col).doc(id).delete()); },
+  async delMany(col, ids, onp){ let i = 0; for (const id of ids) { await this.del(col, id); onp?.(++i, ids.length); await sleep(40); } },
+  async upload(blob){ if (!assets) throw new Error('Su usuario no tiene permiso para subir fotos en este link.'); const a = await assets.upload(blob); return 'asset:' + a.id; },
+  async url(ref){ return ref?.startsWith('asset:') ? '/_blob/' + encodeURIComponent(ref.slice(6)) : ''; }
+ };
+}
+function supaStore(){
+ const U = SUPABASE.url.replace(/\/$/, ''), H = { apikey: SUPABASE.key, Authorization: 'Bearer ' + SUPABASE.key };
+ const rq = async (path, opt = {}) => { const r = await fetch(U + path, { ...opt, headers: { ...H, ...(opt.headers || {}) } }); if (!r.ok) throw new Error('Supabase ' + r.status + ': ' + (await r.text()).slice(0, 200)); return r; };
+ const inList = ids => '(' + ids.map(i => '"' + String(i).replace(/"/g, '') + '"').join(',') + ')';
+ return {
+  mode: 'supabase', label: 'Base compartida (Supabase)',
+  info: 'Los datos se guardan en la tabla vcd_docs y las fotos en el bucket "' + SUPABASE.bucket + '" de su proyecto Supabase.',
+  async all(col){ const out = []; for (let from = 0; ; from += 1000) {
+    const r = await rq(`/rest/v1/vcd_docs?select=id,data&col=eq.${encodeURIComponent(col)}&order=id`, { headers: { Range: `${from}-${from + 999}` } });
+    const a = await r.json(); a.forEach(x => out.push({ ...x.data, _k: x.id })); if (a.length < 1000) break; } return out; },
+  async query(col, f, v){ const r = await rq(`/rest/v1/vcd_docs?select=id,data&col=eq.${encodeURIComponent(col)}&data->>${encodeURIComponent(f)}=eq.${encodeURIComponent(v)}`); return (await r.json()).map(x => ({ ...x.data, _k: x.id })); },
+  async get(col, id){ const r = await rq(`/rest/v1/vcd_docs?select=id,data&col=eq.${encodeURIComponent(col)}&id=eq.${encodeURIComponent(id)}`); const a = await r.json(); return a[0] ? { ...a[0].data, _k: id } : null; },
+  async put(col, id, data){ await this.putMany(col, [{ ...data, _k: id }]); },
+  async putMany(col, items, onp){ for (let i = 0; i < items.length; i += 300) { const ch = items.slice(i, i + 300);
+    await rq('/rest/v1/vcd_docs', { method: 'POST', headers: { 'Content-Type': 'application/json', Prefer: 'resolution=merge-duplicates,return=minimal' }, body: JSON.stringify(ch.map(d => ({ col, id: d._k, data: d }))) });
+    onp?.(Math.min(i + 300, items.length), items.length); } },
+  async del(col, id){ await this.delMany(col, [id]); },
+  async delMany(col, ids, onp){ for (let i = 0; i < ids.length; i += 100) { await rq(`/rest/v1/vcd_docs?col=eq.${encodeURIComponent(col)}&id=in.${encodeURIComponent(inList(ids.slice(i, i + 100)))}`, { method: 'DELETE' }); onp?.(Math.min(i + 100, ids.length), ids.length); } },
+  async upload(blob){ const p = `${today(new Date())}/${Date.now()}-${Math.random().toString(36).slice(2, 8)}.jpg`;
+   await rq(`/storage/v1/object/${SUPABASE.bucket}/${p}`, { method: 'POST', headers: { 'Content-Type': 'image/jpeg' }, body: blob }); return 'supa:' + p; },
+  async url(ref){ return ref?.startsWith('supa:') ? `${U}/storage/v1/object/public/${SUPABASE.bucket}/${ref.slice(5)}` : ''; }
+ };
+}
+function localStore(){
+ let dbp = null; const urls = {};
+ const open = () => dbp ??= new Promise((res, rej) => { const r = indexedDB.open('validador-cd-rimac', 1);
+  r.onupgradeneeded = () => { const d = r.result; const s = d.createObjectStore('docs', { keyPath: 'pk' }); s.createIndex('col', 'col'); d.createObjectStore('fotos'); };
+  r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error); });
+ const tx = async (st, mode, fn) => { const d = await open(); return new Promise((res, rej) => { const t = d.transaction(st, mode); let out; Promise.resolve(fn(t.objectStore(st), v => out = v)); t.oncomplete = () => res(out); t.onerror = () => rej(t.error); }); };
+ return {
+  mode: 'local', label: 'Solo este navegador',
+  info: 'Modo demostración: los datos y fotos se guardan solo en este navegador (IndexedDB). Otros equipos no los ven. Para uso real, publíquelo como artifact o configure Supabase.',
+  all: col => tx('docs', 'readonly', (s, set) => { const r = s.index('col').getAll(col); r.onsuccess = () => set(r.result.map(x => x.data)); }),
+  async query(col, f, v){ return (await this.all(col)).filter(x => String(x[f]) === String(v)); },
+  get: (col, id) => tx('docs', 'readonly', (s, set) => { const r = s.get(col + '/' + id); r.onsuccess = () => set(r.result ? r.result.data : null); }),
+  put: (col, id, data) => tx('docs', 'readwrite', s => s.put({ pk: col + '/' + id, col, data: { ...data, _k: id } })),
+  async putMany(col, items, onp){ await tx('docs', 'readwrite', s => items.forEach(d => s.put({ pk: col + '/' + d._k, col, data: d }))); onp?.(items.length, items.length); },
+  del: (col, id) => tx('docs', 'readwrite', s => s.delete(col + '/' + id)),
+  async delMany(col, ids, onp){ await tx('docs', 'readwrite', s => ids.forEach(id => s.delete(col + '/' + id))); onp?.(ids.length, ids.length); },
+  async upload(blob){ const k = Date.now() + '-' + Math.random().toString(36).slice(2, 8); await tx('fotos', 'readwrite', s => s.put(blob, k)); return 'local:' + k; },
+  async url(ref){ if (!ref?.startsWith('local:')) return ''; if (urls[ref]) return urls[ref];
+   const b = await tx('fotos', 'readonly', (s, set) => { const r = s.get(ref.slice(6)); r.onsuccess = () => set(r.result); }); return b ? (urls[ref] = URL.createObjectURL(b)) : ''; }
+ };
+}
+function loadScript(src){ return new Promise((res, rej) => { const s = document.createElement('script'); s.src = src; s.onload = res; s.onerror = () => rej(new Error('No se pudo cargar ' + src)); document.head.appendChild(s); }); }
+async function shrink(blob, max = 300000){
+ let b = blob, sc = 1;
+ while (b.size > max && sc > 0.3) { sc *= 0.8; const bm = await createImageBitmap(blob); const c = document.createElement('canvas'); c.width = Math.round(bm.width * sc); c.height = Math.round(bm.height * sc);
+  c.getContext('2d').drawImage(bm, 0, 0, c.width, c.height); b = await new Promise(r => c.toBlob(r, 'image/jpeg', .75)); }
+ return b;
+}
+const toDataURL = b => new Promise((res, rej) => { const r = new FileReader(); r.onload = () => res(r.result); r.onerror = () => rej(r.error); r.readAsDataURL(b); });
+async function firebaseStore(){
+ const V = 'https://www.gstatic.com/firebasejs/10.12.2/';
+ await loadScript(V + 'firebase-app-compat.js');
+ await Promise.all(['auth','firestore'].concat(FIREBASE.fotosEn === 'storage' ? ['storage'] : []).map(m => loadScript(V + `firebase-${m}-compat.js`)));
+ const fb = window.firebase; const { fotosEn, ...cfg } = FIREBASE; fb.initializeApp(cfg);
+ await fb.auth().signInAnonymously();
+ const fs = fb.firestore(), urls = {};
+ const withK = d => ({ ...d.data(), _k: d.id });
+ const batchRun = async (ops, onp) => { for (let i = 0; i < ops.length; i += 400) { const b = fs.batch(); ops.slice(i, i + 400).forEach(f => f(b)); await b.commit(); onp?.(Math.min(i + 400, ops.length), ops.length); } };
+ return {
+  mode: 'firebase', label: 'Base compartida (Firebase)',
+  info: 'Los datos se guardan en Firestore del proyecto ' + FIREBASE.projectId + (fotosEn === 'storage' ? ' y las fotos en Cloud Storage.' : '. Las fotos se guardan comprimidas en la colección "fotos" de Firestore.'),
+  async all(col){ return (await fs.collection(col).get()).docs.map(withK); },
+  async query(col, f, v){ return (await fs.collection(col).where(f, '==', v).get()).docs.map(withK); },
+  async get(col, id){ const d = await fs.collection(col).doc(id).get(); return d.exists ? withK(d) : null; },
+  async put(col, id, data){ await fs.collection(col).doc(id).set({ ...data, _k: id }); },
+  async putMany(col, items, onp){ await batchRun(items.map(it => b => b.set(fs.collection(col).doc(it._k), it)), onp); },
+  async del(col, id){ await fs.collection(col).doc(id).delete(); },
+  async delMany(col, ids, onp){ await batchRun(ids.map(id => b => b.delete(fs.collection(col).doc(id))), onp); },
+  async upload(blob){ const id = `${today(new Date())}_${Date.now()}_${Math.random().toString(36).slice(2, 8)}`;
+   if (fotosEn === 'storage') { await fb.storage().ref('evidencias/' + id + '.jpg').put(blob, { contentType: 'image/jpeg' }); return 'fbs:' + id; }
+   const d = await toDataURL(await shrink(blob)); await fs.collection('fotos').doc(id).set({ d, creado: new Date().toISOString() }); return 'fbf:' + id; },
+  async url(ref){ if (!ref) return ''; if (urls[ref]) return urls[ref];
+   if (ref.startsWith('fbs:')) return urls[ref] = await fb.storage().ref('evidencias/' + ref.slice(4) + '.jpg').getDownloadURL();
+   if (ref.startsWith('fbf:')) { const d = await fs.collection('fotos').doc(ref.slice(4)).get(); const v = d.exists ? d.data().d : ''; return urls[ref] = /^data:image\/(jpeg|png|webp);base64,/.test(v) ? v : ''; }
+   return ''; },
+  async delFoto(ref){ if (ref?.startsWith('fbf:')) await fs.collection('fotos').doc(ref.slice(4)).delete(); }
+ };
+}
+async function initStore(){
+ if (FIREBASE.projectId && FIREBASE.apiKey && !window.claude?.use) return firebaseStore();
+ if (SUPABASE.url && SUPABASE.key) return supaStore();
+ if (window.claude?.use) {
+  const db = await window.claude.use('db');
+  if (db) { let assets = null; try { assets = await window.claude.use('assets'); } catch {} return artifactStore(db, assets); }
+  return null;
+ }
+ try { indexedDB; return localStore(); } catch { return null; }
+}
+
+/* ---------- claves ---------- */
+let CFG = null;
+async function loadCfg(){ try { CFG = await S.get('cfg', 'claves'); } catch { CFG = null; } return CFG; }
+async function checkPw(role, pw){ await loadCfg(); const h = await hash(pw.trim()); return CFG?.[role] ? CFG[role] === h : pw.trim() === DEF_PW[role]; }
+
+/* ---------- vistas ---------- */
+let ROLE = null;
+function show(v){ ['vLogin','vCli','vRes'].forEach(x => $('#' + x).classList.toggle('hide', x !== v)); $('#salir').classList.toggle('hide', v === 'vLogin'); }
+function setRole(r){ ROLE = r; const p = $('#rol'); p.classList.toggle('hide', !r); p.textContent = r === 'cliente' ? 'Perfil: Cliente' : r === 'resolutor' ? 'Perfil: Resolutor' : ''; }
+$$('#vLogin form').forEach(f => f.addEventListener('submit', async e => {
+ e.preventDefault(); const role = f.dataset.role, inp = f.querySelector('input'), er = f.querySelector('.err');
+ if (!S) { er.textContent = 'La base de datos no está disponible. Inicie sesión en Claude o revise la configuración.'; er.classList.remove('hide'); return; }
+ er.classList.add('hide');
+ if (!(await checkPw(role, inp.value))) { er.textContent = 'Clave incorrecta.'; er.classList.remove('hide'); return; }
+ inp.value = ''; ss('vcd-role', role); enter(role);
+}));
+function enter(role){ setRole(role); if (role === 'cliente') { show('vCli'); cGo(1); } else { show('vRes'); loadAll(); } }
+$('#salir').onclick = () => { CBASE = null; ss('vcd-role', null); setRole(null); show('vLogin'); };
+
+/* ---------- modal / confirmación ---------- */
+function modal(html, onMount){ const ov = document.createElement('div'); ov.className = 'ov'; ov.innerHTML = `<div class="md" role="dialog" aria-modal="true">${html}</div>`;
+ $('#ovHost').appendChild(ov); const close = () => { ov.dispatchEvent(new Event('close')); ov.remove(); };
+ ov.addEventListener('click', e => { if (e.target === ov) close(); }); ov.querySelectorAll('[data-close]').forEach(b => b.onclick = close); onMount?.(ov.querySelector('.md'), close); return close; }
+function ask(title, msg, okTxt = 'Confirmar', typed = ''){
+ return new Promise(res => { let done = false; modal(`<h2>${esc(title)}</h2><p>${esc(msg)}</p>${typed ? `<div class="f"><label for="cfTy">Escriba ${esc(typed)} para confirmar</label><input id="cfTy" autocomplete="off"></div>` : ''}<div class="btns"><button class="btn sec" data-close>Cancelar</button><button class="btn dan" id="cfOk">${esc(okTxt)}</button></div>`,
+  (m, close) => { const ok = m.querySelector('#cfOk'), ty = m.querySelector('#cfTy'); if (ty) { ok.disabled = true; ty.oninput = () => ok.disabled = ty.value.trim().toUpperCase() !== typed; }
+   ok.onclick = () => { done = true; close(); res(true); }; m.parentElement.addEventListener('close', () => { if (!done) res(false); }); }); });
+}
+
+/* ---------- CLIENTE ---------- */
+let CT = null; // {ticket, rows, fotos:{fac,bot,bot2}}
+function cGo(n){ ['cStep1','cStep2','cStep3','cStep4'].forEach((id, i) => $('#' + id).classList.toggle('hide', i + 1 !== n)); $$('.steps span').forEach(s => s.classList.toggle('on', +s.dataset.s === n)); }
+$$('[data-back]').forEach(b => b.onclick = () => cGo(+b.dataset.back));
+function itemRow(p = '', c = ''){
+ const d = document.createElement('div'); d.className = 'itm';
+ d.innerHTML = `<div><label>Presentación</label><select required><option value="">Seleccione…</option>${PRES.map(x => `<option${x === p ? ' selected' : ''}>${esc(x)}</option>`).join('')}</select></div><div><label>Cantidad</label><input type="number" min="1" max="9999" step="1" inputmode="numeric" required value="${esc(c)}"></div><button type="button" class="btn sec sm" aria-label="Quitar" style="min-height:44px">✕</button>`;
+ d.querySelector('button').onclick = () => { if ($('#cItems').children.length > 1) d.remove(); };
+ $('#cItems').appendChild(d);
+}
+$('#cAdd').onclick = () => itemRow();
+let CBASE = null; // base en memoria para la búsqueda del cliente (no se muestra el detalle del pedido)
+$('#cStep1').addEventListener('submit', async e => {
+ e.preventDefault(); const raw = $('#cTicket').value.trim(), q = norm(raw), dig = raw.replace(/\D/g, ''), er = $('#c1err'), res = $('#cRes'); er.classList.add('hide'); res.innerHTML = '';
+ const isNum = /^\d+$/.test(raw.replace(/\s/g, ''));
+ if ((isNum && dig.length < 5) || (!isNum && q.length < 4)) { er.textContent = isNum ? 'Escriba el código o ticket completo.' : 'Escriba al menos 4 letras de su nombre.'; er.classList.remove('hide'); return; }
+ const btn = e.submitter; btn.disabled = true; btn.textContent = 'Buscando…';
+ try { if (!CBASE) CBASE = await S.all('base'); } catch (x) { er.textContent = 'No se pudo consultar la base: ' + (x.message || x.code); er.classList.remove('hide'); }
+ btn.disabled = false; btn.textContent = 'Buscar';
+ if (!CBASE) return;
+ const hit = CBASE.filter(r => isNum ? (String(r.poc) === dig || String(r.ticket) === dig) : norm(r.cliente).includes(q));
+ const tk = {}; hit.forEach(r => (tk[r.ticket] ??= { ticket: String(r.ticket), cliente: r.cliente, poc: r.poc, fecha: r.fTicket }));
+ const list = Object.values(tk).sort((a, b) => String(b.fecha).localeCompare(String(a.fecha))).slice(0, 15);
+ if (!list.length) {
+  res.innerHTML = `<div class="warn">No encontramos reclamos con ese dato. Revise el código o el nombre.${isNum && dig.length >= 6 ? `<div style="margin-top:8px"><button type="button" class="btn sec sm" id="cForce">Continuar con el ticket ${esc(dig)}</button></div>` : ''}</div>`;
+  $('#cForce')?.addEventListener('click', () => cPick({ ticket: dig, cliente: '' }));
+  return; }
+ res.innerHTML = `<p class="muted" style="margin:0 0 8px">Elija su ticket:</p>` + list.map((t, i) => `<button type="button" class="pick" data-i="${i}"><b>Ticket ${esc(t.ticket)}</b><span>${esc(t.cliente)}</span><span class="muted">Código ${esc(t.poc)}${t.fecha ? ' · reportado el ' + esc(t.fecha) : ''}</span></button>`).join('');
+ res.querySelectorAll('.pick').forEach(b => b.onclick = () => cPick(list[+b.dataset.i]));
+});
+async function cPick(t){
+ let prev = []; try { prev = await S.query('evid', 'ticket', t.ticket); } catch {}
+ CT = { ticket: t.ticket, cliente: t.cliente || '', enBase: !!(CBASE || []).find(r => String(r.ticket) === t.ticket), fotos: {}, prev: prev.length };
+ $('#cTk').innerHTML = `<div>Ticket <b>${esc(t.ticket)}</b></div>${t.cliente ? `<div>${esc(t.cliente)}</div>` : '<div class="warn" style="margin:4px 0 0">Este ticket no está en la base cargada. El equipo lo revisará.</div>'}${prev.length ? `<div class="warn" style="margin:6px 0 0">Este ticket ya tiene ${prev.length} envío(s). Si envía de nuevo, se registrará como un envío adicional.</div>` : ''}`;
+ $('#cItems').innerHTML = ''; itemRow(); $('#cTel').value = ''; $('#cCom').value = ''; resetPh(); $('#cRes').innerHTML = ''; cGo(2);
+}
+$('#cStep2').addEventListener('submit', e => {
+ e.preventDefault(); const er = $('#c2err'); er.classList.add('hide');
+ const items = [...$('#cItems').children].map(d => ({ pres: d.querySelector('select').value, cant: parseInt(d.querySelector('input').value, 10) }));
+ if (items.some(i => !i.pres || !(i.cant > 0))) { er.textContent = 'Complete la presentación y la cantidad en cada fila.'; er.classList.remove('hide'); return; }
+ const seen = new Set(); if (items.some(i => seen.has(i.pres) || !seen.add(i.pres))) { er.textContent = 'Hay una presentación repetida: sume las cantidades en una sola fila.'; er.classList.remove('hide'); return; }
+ CT.items = items; CT.tel = $('#cTel').value.trim().slice(0, 30); CT.com = $('#cCom').value.trim().slice(0, 500); cGo(3);
+});
+function resetPh(){ ['phFac','phBot','phBot2'].forEach((id, i) => { const p = $('#' + id); p.classList.remove('ok'); p.querySelector('.thumb').textContent = i === 2 ? 'Opcional' : 'Sin foto'; p.querySelector('button').textContent = 'Tomar foto'; }); }
+$$('[data-cap]').forEach(b => b.onclick = async () => {
+ const k = b.dataset.cap, lbl = { fac: 'Factura', bot: 'Botellas', bot2: 'Botellas (adicional)' }[k];
+ const r = await capture(lbl, CT.ticket); if (!r) return;
+ CT.fotos[k] = r; const ph = $('#' + { fac: 'phFac', bot: 'phBot', bot2: 'phBot2' }[k]);
+ const u = URL.createObjectURL(r.blob); ph.querySelector('.thumb').innerHTML = `<img alt="Foto ${esc(lbl)}" src="${u}">`; ph.classList.add('ok'); b.textContent = 'Volver a tomar';
+});
+$('#cStep3').addEventListener('submit', async e => {
+ e.preventDefault(); const er = $('#c3err'); er.classList.add('hide');
+ if (!CT.fotos.fac || !CT.fotos.bot) { er.textContent = 'Debe tomar la foto de la factura y la foto de las botellas.'; er.classList.remove('hide'); return; }
+ const btn = $('#cSend'), pg = $('#cProg'); btn.disabled = true; pg.classList.remove('hide'); const bar = pg.querySelector('i');
+ try {
+  const keys = ['fac','bot','bot2'].filter(k => CT.fotos[k]); const fotos = {};
+  for (let i = 0; i < keys.length; i++) { bar.style.width = (i / (keys.length + 1) * 100) + '%'; const f = CT.fotos[keys[i]]; fotos[keys[i]] = { ref: await S.upload(f.blob), ...f.verif }; }
+  const id = sid(CT.ticket + '-' + Date.now()); const total = CT.items.reduce((a, i) => a + i.cant, 0);
+  await S.put('evid', id, { ticket: CT.ticket, items: CT.items, total, tel: CT.tel, com: CT.com, fotos, creado: new Date().toISOString(), estado: 'Pendiente', nota: '', cliente: CT.cliente, enBase: CT.enBase, envioPrevio: CT.prev });
+  bar.style.width = '100%';
+  $('#cDone').textContent = `Ticket ${CT.ticket}: ${total} botella(s) reportada(s). Código de envío ${id}. El equipo de CD Rímac revisará su evidencia.`; cGo(4);
+ } catch (x) { er.textContent = 'No se pudo enviar: ' + (x.message || x.code || x); er.classList.remove('hide'); }
+ btn.disabled = false; pg.classList.add('hide'); bar.style.width = 0;
+});
+$('#cNew').onclick = () => { $('#cTicket').value = ''; $('#cRes').innerHTML = ''; CT = null; cGo(1); };
+
+/* ---------- cámara ---------- */
+function exifDate(buf){
+ try { const v = new DataView(buf); if (v.getUint16(0) !== 0xFFD8) return null; let o = 2;
+  while (o < v.byteLength - 4) { const m = v.getUint16(o), len = v.getUint16(o + 2);
+   if (m === 0xFFE1 && v.getUint32(o + 4) === 0x45786966) { const t = o + 10, le = v.getUint16(t) === 0x4949;
+    const u16 = p => v.getUint16(t + p, le), u32 = p => v.getUint32(t + p, le);
+    const ifd = (p, tag) => { const n = u16(p); for (let i = 0; i < n; i++) { const e = p + 2 + i * 12; if (u16(e) === tag) return e; } return -1; };
+    const rd = e => { const c = u32(e + 4), off = c > 4 ? u32(e + 8) : e + 8; let s = ''; for (let i = 0; i < c - 1; i++) s += String.fromCharCode(v.getUint8(t + off + i)); return s; };
+    const i0 = u32(4); const ex = ifd(i0, 0x8769); let s = null;
+    if (ex >= 0) { const e2 = ifd(u32(ex + 8), 0x9003); if (e2 >= 0) s = rd(e2); }
+    if (!s) { const e3 = ifd(i0, 0x0132); if (e3 >= 0) s = rd(e3); }
+    if (!s) return null; const m2 = s.match(/(\d{4}):(\d\d):(\d\d) (\d\d):(\d\d):(\d\d)/); return m2 ? new Date(+m2[1], m2[2] - 1, +m2[3], +m2[4], +m2[5], +m2[6]) : null; }
+   if ((m & 0xFF00) !== 0xFF00) break; o += 2 + len; } } catch {} return null;
+}
+function stamp(src, w, h, label, ticket){
+ const sc = Math.min(1, 1600 / Math.max(w, h)), W = Math.round(w * sc), H = Math.round(h * sc);
+ const c = document.createElement('canvas'); c.width = W; c.height = H; const x = c.getContext('2d'); x.drawImage(src, 0, 0, W, H);
+ const fs = Math.max(14, Math.round(W / 40)), bh = fs * 2; x.fillStyle = 'rgba(11,79,108,.85)'; x.fillRect(0, H - bh, W, bh);
+ x.fillStyle = '#fff'; x.font = `600 ${fs}px Inter, sans-serif`; x.textBaseline = 'middle';
+ const d = new Date(); x.fillText(`VALIDADOR CD RÍMAC · Ticket ${ticket} · ${label} · ${pad(d.getDate())}/${pad(d.getMonth() + 1)}/${d.getFullYear()} ${pad(d.getHours())}:${pad(d.getMinutes())}`, fs * .6, H - bh / 2, W - fs * 1.2);
+ return new Promise(r => c.toBlob(b => r(b), 'image/jpeg', .82));
+}
+function capture(label, ticket){
+ return new Promise(resolve => {
+  let stream = null, done = false;
+  modal(`<h2>Foto: ${esc(label)}</h2><div id="camBox"><p class="muted">Abriendo la cámara…</p></div><div class="err hide" id="camErr"></div><div class="btns"><button class="btn sec" data-close>Cancelar</button><button class="btn sec hide" id="camAlt">Usar la cámara del teléfono</button><button class="btn hide" id="camShot">Tomar foto</button></div>`, (m, close) => {
+   const box = m.querySelector('#camBox'), err = m.querySelector('#camErr'), shot = m.querySelector('#camShot'), alt = m.querySelector('#camAlt');
+   const fail = t => { err.textContent = t; err.classList.remove('hide'); };
+   const finish = r => { done = true; close(); resolve(r); };
+   m.parentElement.addEventListener('close', () => { stream?.getTracks().forEach(t => t.stop()); if (!done) resolve(null); });
+   const useInput = () => {
+    box.innerHTML = `<p>Se abrirá la cámara de su teléfono. Tome la foto en este momento.</p><p class="muted">Solo se aceptan fotos tomadas hace menos de ${MAX_AGE_MIN} minutos.</p>`;
+    alt.classList.remove('hide'); alt.textContent = 'Abrir cámara'; shot.classList.add('hide');
+    const inp = $('#fCam'); inp.value = '';
+    alt.onclick = () => inp.click();
+    inp.onchange = async () => { const f = inp.files[0]; if (!f) return; err.classList.add('hide');
+     if (!/^image\//.test(f.type)) return fail('El archivo no es una imagen.');
+     const now = Date.now(), lim = MAX_AGE_MIN * 60000; const ex = exifDate(await f.slice(0, 262144).arrayBuffer());
+     const lm = f.lastModified || 0;
+     if (ex && now - ex.getTime() > lim) return fail('Esta foto fue tomada antes (' + fmtDT(ex.toISOString()) + '). Tome una foto nueva con la cámara.');
+     if (lm && now - lm > lim) return fail('Esta imagen parece ser de la galería. Tome una foto nueva con la cámara.');
+     const img = new Image(), u = URL.createObjectURL(f);
+     img.onload = async () => { const b = await stamp(img, img.naturalWidth, img.naturalHeight, label, ticket); URL.revokeObjectURL(u);
+      finish({ blob: b, verif: { metodo: 'Cámara del teléfono', fechaFoto: (ex || new Date(lm || now)).toISOString(), exif: !!ex, nombre: f.name.slice(0, 80) } }); };
+     img.onerror = () => fail('No se pudo leer la imagen (formato no compatible). En iPhone, configure Cámara > Formatos > Más compatible.');
+     img.src = u; };
+   };
+   if (!navigator.mediaDevices?.getUserMedia) return useInput();
+   navigator.mediaDevices.getUserMedia({ video: { facingMode: { ideal: 'environment' }, width: { ideal: 1920 } }, audio: false }).then(s => {
+    stream = s; box.innerHTML = '<video autoplay playsinline muted></video>'; const v = box.querySelector('video'); v.srcObject = s;
+    shot.classList.remove('hide'); alt.classList.remove('hide');
+    alt.onclick = () => { stream.getTracks().forEach(t => t.stop()); stream = null; useInput(); };
+    shot.onclick = async () => { if (!v.videoWidth) return; const b = await stamp(v, v.videoWidth, v.videoHeight, label, ticket);
+     finish({ blob: b, verif: { metodo: 'Cámara en vivo', fechaFoto: new Date().toISOString(), exif: false } }); };
+   }).catch(() => useInput());
+  });
+ });
+}
+
+/* ---------- RESOLUTOR ---------- */
+const D = { base: [], evid: [], alarmas: {}, lotes: [] };
+let page = 0; const PS = 50;
+async function loadAll(){
+ $('#kpis').innerHTML = '<p class="muted">Cargando datos…</p>';
+ const tm = setTimeout(() => { if (!loadAll.ok) $('#kpis').innerHTML = '<div class="warn">La base tarda en responder. Revise su conexión.</div>'; }, 10000);
+ loadAll.ok = false;
+ try { const [b, e, a, l] = await Promise.all([S.all('base'), S.all('evid'), S.all('alarmas'), S.all('lotes')]);
+  D.base = b; D.evid = e.map(x => x.estado === 'Rechazado' ? { ...x, estado: 'Falso' } : x); D.alarmas = Object.fromEntries(a.map(x => [x._k, x])); D.lotes = l; loadAll.ok = true; }
+ catch (x) { loadAll.ok = true; toast('No se pudieron cargar los datos: ' + (x.message || x.code)); $('#kpis').innerHTML = `<div class="err">No se pudieron cargar los datos: ${esc(x.message || x.code)}</div>`; }
+ clearTimeout(tm); renderAll();
+}
+function groups(){ const g = {}; D.base.forEach(r => { if (!r.factura && !r.poc) return; (g[dupKey(r)] ??= []).push(r); }); return Object.fromEntries(Object.entries(g).filter(([, v]) => v.length > 1)); }
+function evByTicket(){ const m = {}; D.evid.forEach(e => (m[e.ticket] ??= []).push(e)); return m; }
+function evFlags(e){ const f = []; const rows = D.base.filter(r => String(r.ticket) === String(e.ticket)); const rep = rows.reduce((a, r) => a + (Number(r.unid) || 0), 0);
+ if (!rows.length) f.push(['Ticket no está en la base','red']); else if (e.total !== rep) f.push([`Declara ${e.total}, base reporta ${rep}`,'amb']);
+ const n = D.evid.filter(x => x.ticket === e.ticket).length; if (n > 1) f.push([`${n} envíos para el ticket`,'amb']);
+ const gs = groups(); if (rows.some(r => gs[dupKey(r)] && D.alarmas[sid(dupKey(r))]?.estado !== 'No es duplicado')) f.push(['Ticket con posible duplicado','red']);
+ return f; }
+function renderAll(){
+ const gs = groups(), pend = Object.keys(gs).filter(k => !D.alarmas[sid(k)]?.estado || D.alarmas[sid(k)].estado === 'Pendiente');
+ const evP = D.evid.filter(e => e.estado === 'Pendiente').length, tickets = new Set(D.base.map(r => r.ticket)).size;
+ const evT = new Set(D.evid.map(e => e.ticket)).size;
+ $('#kpis').innerHTML = `<div class="kpi"><b>${D.base.length}</b><span>registros en base</span></div><div class="kpi"><b>${tickets}</b><span>tickets</span></div><div class="kpi al"><b>${pend.length}</b><span>alarmas de duplicado por revisar</span></div><div class="kpi"><b>${evT}</b><span>tickets con evidencia · ${evP} pendientes</span></div>`;
+ $('#nAl').textContent = pend.length; $('#nAl').classList.toggle('hide', !pend.length); $('#nEv').textContent = evP; $('#nEv').classList.toggle('hide', !evP);
+ renderDash(); renderBase(); renderLotes(); renderAlarmas(); renderEvid();
+ $('#stInfo').textContent = S.info;
+ $('#pwInfo').textContent = CFG?.cliente ? 'Las claves fueron personalizadas.' : `Claves iniciales en uso (cliente: ${DEF_PW.cliente}, resolutor: ${DEF_PW.resolutor}). Cámbielas antes de compartir el link.`;
+}
+function renderBase(){
+ const q = norm($('#q').value), f = $('#flt').value, gs = groups(), ev = evByTicket();
+ let rows = D.base.filter(r => !q || norm([r.ticket, r.cliente, r.factura, r.poc, r.ruta, r.material, r.supervisor, r.empresa, r.zona].join(' ')).includes(q));
+ if (f === 'al') rows = rows.filter(r => gs[dupKey(r)]); if (f === 'ev') rows = rows.filter(r => ev[r.ticket]); if (f === 'noev') rows = rows.filter(r => !ev[r.ticket]);
+ rows.sort((a, b) => (gs[dupKey(b)] ? 1 : 0) - (gs[dupKey(a)] ? 1 : 0) || String(b.fTicket).localeCompare(String(a.fTicket)) || String(a.ticket).localeCompare(String(b.ticket)));
+ const pages = Math.max(1, Math.ceil(rows.length / PS)); page = Math.min(page, pages - 1);
+ const sl = rows.slice(page * PS, page * PS + PS);
+ $('#tb tbody').innerHTML = sl.length ? sl.map(r => { const g = gs[dupKey(r)], a = g && D.alarmas[sid(dupKey(r))]?.estado; const e = ev[r.ticket];
+  const tags = (g ? `<span class="tag ${a && a !== 'Pendiente' ? 't-mut' : 't-red'}">${a && a !== 'Pendiente' ? esc(a) : 'Posible duplicado ×' + g.length}</span>` : '') + (e ? estTag(e[e.length - 1]) : '<span class="tag t-mut">Sin evidencia</span>');
+  return `<tr class="${g && (!a || a === 'Pendiente') ? 'alarm' : ''}"><td>${esc(r.ticket)}</td><td>${esc(r.cliente)}</td><td>${esc(r.poc)}</td><td style="white-space:nowrap">${esc(r.factura)}</td><td>${esc(r.material)}</td><td class="n">${esc(r.unid)}</td><td>${esc(r.supervisor)}</td><td>${esc(r.ruta)}</td><td>${tags}</td><td class="acts"><button data-ed="${esc(r._k)}">Editar</button><button class="d" data-dl="${esc(r._k)}">Eliminar</button></td></tr>`; }).join('')
+  : `<tr><td colspan="10" class="muted">${D.base.length ? 'Ningún registro coincide con la búsqueda.' : 'La base está vacía. Cargue el Excel de adulterados para empezar.'}</td></tr>`;
+ $('#pgInfo').textContent = rows.length ? `${page * PS + 1}–${page * PS + sl.length} de ${rows.length}` : ''; $('#pgPrev').disabled = page === 0; $('#pgNext').disabled = page >= pages - 1;
+}
+function renderLotes(){
+ const l = [...D.lotes].sort((a, b) => String(b.fecha).localeCompare(String(a.fecha)));
+ $('#tbL tbody').innerHTML = l.length ? l.map(x => `<tr><td style="white-space:nowrap">${fmtDT(x.fecha)}</td><td>${esc(x.archivo)}</td><td class="n">${esc(x.filas)}</td><td class="n">${esc(x.nuevos)}</td><td class="n">${esc(x.actualizados)}</td><td class="acts"><button class="d" data-dlote="${esc(x._k)}">Eliminar carga</button></td></tr>`).join('') : '<tr><td colspan="6" class="muted">Aún no hay cargas.</td></tr>';
+}
+function renderAlarmas(){
+ const gs = groups(), f = $('#aFlt').value;
+ const list = Object.entries(gs).filter(([k]) => !f || !D.alarmas[sid(k)]?.estado || D.alarmas[sid(k)].estado === 'Pendiente');
+ $('#alList').innerHTML = list.length ? list.map(([k, rs]) => { const a = D.alarmas[sid(k)] || {}, rev = a.estado && a.estado !== 'Pendiente';
+  return `<div class="grp${rev ? ' rev' : ''}"><h3><span class="tag ${rev ? 't-mut' : 't-red'}">${rev ? esc(a.estado) : 'Alarma'}</span> Factura ${esc(rs[0].factura)} · POC ${esc(rs[0].poc)} · ${esc(rs[0].unid)} unid.</h3>
+  <div class="scroll" style="margin-top:8px"><table class="stack"><thead><tr><th>Ticket</th><th>Cliente</th><th>Material</th><th>Unid.</th><th>Fecha ticket</th><th>Ruta</th></tr></thead><tbody>${rs.map(r => `<tr><td>${esc(r.ticket)}</td><td>${esc(r.cliente)}</td><td>${esc(r.material)}</td><td class="n">${esc(r.unid)}</td><td>${esc(r.fTicket)}</td><td>${esc(r.ruta)}</td></tr>`).join('')}</tbody></table></div>
+  <div class="ctl" data-ak="${esc(sid(k))}"><select aria-label="Estado de la alarma">${['Pendiente','No es duplicado','Duplicado confirmado'].map(o => `<option${o === (a.estado || 'Pendiente') ? ' selected' : ''}>${o}</option>`).join('')}</select><input placeholder="Nota (opcional)" value="${esc(a.nota)}" aria-label="Nota"><button class="btn sm" data-asave>Guardar</button></div></div>`; }).join('')
+  : `<p class="muted">${Object.keys(gs).length ? 'No hay alarmas pendientes.' : 'No se detectaron posibles duplicados.'}</p>`;
+ const evA = D.evid.map(e => [e, evFlags(e)]).filter(([, f]) => f.length);
+ $('#alEv').innerHTML = evA.length ? evA.map(([e, f]) => `<div class="ev" data-ev="${esc(e._k)}"><div><b>Ticket ${esc(e.ticket)}</b></div><div>${f.map(([t, c]) => `<span class="tag t-${c}">${esc(t)}</span>`).join('')}</div><div class="muted">${fmtDT(e.creado)}</div></div>`).join('') : '<p class="muted">Sin alarmas en las evidencias.</p>';
+}
+const EST = { Pendiente: ['Pendiente de validar','amb'], Validado: ['Validado (caso real)','ok'], Falso: ['Falso','red'] };
+const estTag = e => { const x = EST[e.estado] || [e.estado, 'mut']; return `<span class="tag t-${x[1]}">${esc(x[0])}</span>`; };
+function presOf(mat){ const m = norm(mat); let best = ''; PRES.forEach(p => { const n = norm(p); if (m.startsWith(n) && n.length > norm(best).length) best = p; }); return best; }
+async function renderEvid(){
+ const q = norm($('#eq').value), f = $('#eFlt').value; const byT = {}; D.base.forEach(r => byT[r.ticket] ??= r);
+ const l = D.evid.filter(e => (!f || e.estado === f) && (!q || norm(e.ticket + ' ' + (byT[e.ticket]?.cliente || e.cliente || '') + ' ' + (byT[e.ticket]?.poc || '')).includes(q))).sort((a, b) => String(b.creado).localeCompare(String(a.creado)));
+ const host = $('#evList');
+ host.innerHTML = l.length ? l.map(e => { const fl = evFlags(e);
+  return `<div class="ev" data-ev="${esc(e._k)}" tabindex="0"><div class="th" data-thumb="${esc(e.fotos?.bot?.ref || '')}"></div><div><b>Ticket ${esc(e.ticket)}</b> · ${esc(byT[e.ticket]?.cliente || e.cliente || 'No está en la base')}<div class="muted">${(e.items || []).map(i => esc(i.pres) + ' × ' + esc(i.cant)).join('; ')} · ${fmtDT(e.creado)}</div><div>${fl.map(([t, c]) => `<span class="tag t-${c}">${esc(t)}</span>`).join('')}</div></div><div>${estTag(e)}</div></div>`; }).join('')
+  : `<p class="muted">${D.evid.length ? 'Ninguna evidencia coincide.' : 'Aún no hay evidencias enviadas por clientes.'}</p>`;
+ for (const t of host.querySelectorAll('[data-thumb]')) { const u = await S.url(t.dataset.thumb); if (u && /^(\/_blob\/|https:\/\/|blob:|data:image\/(jpeg|png|webp);base64,)/.test(u)) { const i = new Image(); i.alt = ''; i.loading = 'lazy'; i.src = u; t.appendChild(i); } }
+}
+async function openEv(id){
+ const e = D.evid.find(x => x._k === id); if (!e) return; const rows = D.base.filter(r => String(r.ticket) === String(e.ticket)), r0 = rows[0];
+ const ph = []; for (const [k, l] of [['fac','Factura'],['bot','Botellas'],['bot2','Botellas (adicional)']]) { const f = e.fotos?.[k]; if (!f) continue; const u = await S.url(f.ref);
+  ph.push(`<figure>${u && /^(\/_blob\/|https:\/\/|blob:|data:image\/(jpeg|png|webp);base64,)/.test(u) ? `<a href="${esc(u)}" target="_blank" rel="noopener"><img alt="${l}" src="${esc(u)}"></a>` : '<div class="warn">Foto no disponible</div>'}<figcaption><b>${l}</b> · ${esc(f.metodo)} · ${fmtDT(f.fechaFoto)}${f.exif ? ' · fecha EXIF verificada' : ''}</figcaption></figure>`); }
+ // comparación: ticket original vs declaración del cliente
+ const cmp = {}; rows.forEach(r => { const k = presOf(r.material) || r.material; (cmp[k] ??= { orig: 0, decl: 0, mats: new Set() }); cmp[k].orig += Number(r.unid) || 0; cmp[k].mats.add(r.material); });
+ (e.items || []).forEach(i => { (cmp[i.pres] ??= { orig: 0, decl: 0, mats: new Set() }); cmp[i.pres].decl += Number(i.cant) || 0; });
+ const tO = rows.reduce((a, r) => a + (Number(r.unid) || 0), 0);
+ const cmpRows = Object.entries(cmp).map(([k, v]) => { const d = v.decl - v.orig; return `<tr><td>${esc(k)}${v.mats.size && ![...v.mats].every(m => m === k) ? `<div class="muted">${esc([...v.mats].join(', '))}</div>` : ''}</td><td class="n">${v.orig}</td><td class="n">${v.decl}</td><td class="n dif ${d === 0 ? 'good' : 'bad'}">${d === 0 ? 'Coincide' : (d > 0 ? '+' : '') + d}</td></tr>`; }).join('');
+ modal(`<h2>Evidencia · Ticket ${esc(e.ticket)}</h2>
+  <div class="tk"><div><b>${esc(r0?.cliente || e.cliente || 'Ticket no está en la base')}</b></div>${r0 ? `<div class="muted">Código ${esc(r0.poc)} · Factura ${esc([...new Set(rows.map(r => r.factura))].join(', '))} · Fecha factura ${esc(r0.fFactura)} · Ticket creado ${esc(r0.fTicket)}</div><div class="muted">Ruta ${esc(r0.ruta)} · ${esc(r0.empresa)} · Supervisor ${esc(r0.supervisor)}</div>` : ''}${e.tel ? `<div>Teléfono: ${esc(e.tel)}</div>` : ''}${e.com ? `<div>Comentario del cliente: ${esc(e.com)}</div>` : ''}<div class="muted">Enviado ${fmtDT(e.creado)}</div><div>${evFlags(e).map(([t, c]) => `<span class="tag t-${c}">${esc(t)}</span>`).join('')}</div></div>
+  <h3 style="font-size:17px;margin:4px 0 8px">Ticket original vs. declaración del cliente</h3>
+  <div class="scroll"><table class="cmp stack"><thead><tr><th>Presentación</th><th>Ticket original</th><th>Declaró el cliente</th><th>Diferencia</th></tr></thead><tbody>${cmpRows}<tr><td><b>Total</b></td><td class="n"><b>${tO}</b></td><td class="n"><b>${esc(e.total)}</b></td><td class="n dif ${tO === e.total ? 'good' : 'bad'}">${tO === e.total ? 'Coincide' : (e.total - tO > 0 ? '+' : '') + (e.total - tO)}</td></tr></tbody></table></div>
+  ${r0 ? '' : '<div class="warn">No hay ticket original en la base para comparar.</div>'}
+  <h3 style="font-size:17px;margin:16px 0 8px">Fotos del cliente</h3>
+  <div class="photos">${ph.join('')}</div>
+  <h3 style="font-size:17px;margin:16px 0 8px">Resultado de la validación</h3>
+  <div class="stbtn" id="evSt">${Object.entries(EST).map(([k, [l, c]]) => `<button type="button" class="btn ${c === 'ok' ? '' : c === 'red' ? 'dan' : 'sec'}${(e.estado === k) ? ' on' : ''}" data-st="${k}">${l}</button>`).join('')}</div>
+  <div class="f" style="margin-top:12px"><label for="evNo">Nota del resolutor</label><input id="evNo" value="${esc(e.nota)}" maxlength="300"></div>
+  <div class="btns"><button class="btn dan sec" id="evDel">Eliminar evidencia</button><button class="btn sec" data-close>Cerrar</button><button class="btn" id="evSave">Guardar</button></div>`, (m, close) => {
+  let est = e.estado; m.querySelectorAll('[data-st]').forEach(b => b.onclick = () => { est = b.dataset.st; m.querySelectorAll('[data-st]').forEach(x => x.classList.toggle('on', x === b)); });
+  m.querySelector('#evSave').onclick = async () => { const n = { ...e, estado: est, nota: m.querySelector('#evNo').value.trim(), revisado: new Date().toISOString() }; delete n._k;
+   try { await S.put('evid', id, n); Object.assign(e, n); close(); renderAll(); toast('Evidencia guardada: ' + EST[est][0]); } catch (x) { toast('No se pudo guardar: ' + (x.message || x.code)); } };
+  m.querySelector('#evDel').onclick = async () => { close(); if (!(await ask('Eliminar evidencia', `Se eliminará el envío del ticket ${e.ticket}. Esto no se puede deshacer.`, 'Eliminar'))) return;
+   try { for (const f of Object.values(e.fotos || {})) { try { await S.delFoto?.(f.ref); } catch {} } await S.del('evid', id); D.evid = D.evid.filter(x => x._k !== id); renderAll(); toast('Evidencia eliminada'); } catch (x) { toast('No se pudo eliminar: ' + (x.message || x.code)); } };
+ });
+}
+function renderDash(){
+ const sel = $('#dMes'), cur = sel.value; const meses = [...new Set(D.evid.map(e => String(e.creado || '').slice(0, 7)).filter(Boolean))].sort().reverse();
+ const MN = ['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];
+ sel.innerHTML = '<option value="">Todo el periodo</option>' + meses.map(m => `<option value="${esc(m)}"${m === cur ? ' selected' : ''}>${MN[+m.slice(5) - 1]} ${m.slice(0, 4)}</option>`).join('');
+ const ev = D.evid.filter(e => !sel.value || String(e.creado).startsWith(sel.value)); const byT = {}; D.base.forEach(r => byT[r.ticket] ??= r);
+ const c = k => ev.filter(e => e.estado === k), V = c('Validado'), P = c('Pendiente'), F = c('Falso'), bot = a => a.reduce((s, e) => s + (Number(e.total) || 0), 0);
+ const pct = (a, b) => b ? Math.round(a / b * 100) + '%' : '–'; const dec = V.length + F.length;
+ const ticketsBase = new Set(D.base.map(r => String(r.ticket))), conEv = new Set(D.evid.map(e => String(e.ticket)));
+ const sinEv = [...ticketsBase].filter(t => !conEv.has(t)).length;
+ $('#dKpi').innerHTML = `<div class="kpi"><b>${ev.length}</b><span>evidencias recibidas</span></div><div class="kpi ok"><b>${V.length}</b><span>validados, casos reales · ${bot(V)} botellas</span></div><div class="kpi amb"><b>${P.length}</b><span>pendientes de validar · ${bot(P)} botellas</span></div><div class="kpi al"><b>${F.length}</b><span>falsos · ${bot(F)} botellas</span></div><div class="kpi"><b>${pct(V.length, dec)}</b><span>de los casos revisados son reales</span></div><div class="kpi"><b>${sinEv}</b><span>tickets de la base sin evidencia</span></div>`;
+ const bars = (host, keyFn, val = () => 1, top = 10) => { const g = {};
+  ev.forEach(e => { [].concat(keyFn(e)).forEach(([k, w]) => { k = k || 'Sin dato'; (g[k] ??= { Validado: 0, Pendiente: 0, Falso: 0 }); g[k][e.estado in g[k] ? e.estado : 'Pendiente'] += w ?? val(e); }); });
+  const arr = Object.entries(g).map(([k, v]) => [k, v, v.Validado + v.Pendiente + v.Falso]).sort((a, b) => b[2] - a[2]).slice(0, top); const mx = Math.max(1, ...arr.map(a => a[2]));
+  $(host).innerHTML = arr.length ? arr.map(([k, v, t]) => `<div class="bar"><span class="lb" title="${esc(k)}">${esc(k)}</span><span class="tr" style="width:${Math.max(4, t / mx * 100)}%">${[['Validado','c-ok'],['Pendiente','c-amb'],['Falso','c-red']].map(([s, cl]) => v[s] ? `<i class="${cl}" style="width:${v[s] / t * 100}%" title="${s}: ${v[s]}"></i>` : '').join('')}</span><span class="v">${t}</span></div>`).join('') : '<p class="muted">Sin evidencias en el periodo.</p>'; };
+ bars('#dSup', e => [[byT[e.ticket]?.supervisor]]);
+ bars('#dEmp', e => [[byT[e.ticket]?.empresa]]);
+ bars('#dRuta', e => [[byT[e.ticket]?.ruta]]);
+ bars('#dPres', e => (e.items || []).map(i => [i.pres, Number(i.cant) || 0]));
+}
+function editRow(id){
+ const r = id ? D.base.find(x => x._k === id) : {}; if (!r) return;
+ modal(`<h2>${id ? 'Editar registro' : 'Nuevo registro'}</h2><form id="edF"><div class="grid2">${FIELDS.map(([k, l]) => `<div class="f"><label for="ed_${k}">${esc(l)}${REQ.includes(k) ? ' *' : ''}</label><input id="ed_${k}" name="${k}" value="${esc(r[k])}"${REQ.includes(k) ? ' required' : ''}></div>`).join('')}</div>
+  <div class="btns"><button type="button" class="btn sec" data-close>Cancelar</button><button class="btn" type="submit">Guardar</button></div></form>`, (m, close) => {
+  m.querySelector('#edF').onsubmit = async ev => { ev.preventDefault(); const n = { ...r }; FIELDS.forEach(([k]) => n[k] = m.querySelector('#ed_' + k).value.trim());
+   n.unid = Number(n.unid) || 0; n.ticket = n.ticket.replace(/\D/g, ''); n.actualizado = new Date().toISOString(); if (!id) { n.creado = n.actualizado; n.lote = 'manual'; }
+   const k = id || sid(`${n.ticket}_${n.sku}_${n.factura}_${n.unid}`) + '_m' + Date.now().toString(36); delete n._k;
+   try { await S.put('base', k, n); n._k = k; if (id) Object.assign(r, n); else D.base.push(n); close(); renderAll(); toast('Registro guardado'); } catch (x) { toast('No se pudo guardar: ' + (x.message || x.code)); } };
+ });
+}
+
+/* ---------- carga de Excel ---------- */
+function cellVal(v){ if (v instanceof Date) return today(new Date(v.getTime() + 43200000)); if (typeof v === 'number') return Math.round(v * 100) / 100; return v == null ? '' : String(v).trim(); }
+function parseBook(wb){
+ for (const name of wb.SheetNames) { const a = XLSX.utils.sheet_to_json(wb.Sheets[name], { header: 1, raw: true, defval: null });
+  for (let h = 0; h < Math.min(15, a.length); h++) { const hdr = (a[h] || []).map(norm); const map = {};
+   for (const [k, , al] of FIELDS) { const i = hdr.findIndex((x, j) => !Object.values(map).includes(j) && x && al.some(s => s[0] === '~' ? x.includes(s.slice(1)) : x === s)); if (i >= 0) map[k] = i; }
+   if (REQ.every(k => k in map)) { const rows = [];
+    for (const row of a.slice(h + 1)) { if (!row || row[map.ticket] == null || row[map.ticket] === '') continue; const r = {};
+     for (const [k] of FIELDS) r[k] = k in map ? cellVal(row[map[k]]) : '';
+     r.ticket = String(r.ticket).replace(/\.0+$/, '').replace(/\D/g, ''); r.poc = String(r.poc).replace(/\.0+$/, ''); r.sku = String(r.sku); r.unid = Number(r.unid) || 0;
+     if (r.ticket) rows.push(r); }
+    return { sheet: name, rows, missing: FIELDS.filter(([k]) => !(k in map)).map(f => f[1]) }; } } }
+ return null;
+}
+async function upload(file){
+ const st = $('#upState'); st.innerHTML = `<div class="card"><b>Leyendo ${esc(file.name)}…</b><div class="prog"><i></i></div><div class="muted" id="upMsg"></div></div>`;
+ const bar = st.querySelector('.prog i'), msg = st.querySelector('#upMsg');
+ try {
+  if (!window.XLSX) throw new Error('No cargó el lector de Excel. Revise su conexión a internet y recargue.');
+  const wb = XLSX.read(await file.arrayBuffer(), { type: 'array', cellDates: true }); const p = parseBook(wb);
+  if (!p) throw new Error('No se encontró una hoja con las columnas ID del ticket, POC ID, REFERNCIA (factura) y # UNIDADES REPORTADAS.');
+  if (!p.rows.length) throw new Error('La hoja ' + p.sheet + ' no tiene filas con ticket.');
+  const lote = sid('L' + Date.now().toString(36)), now = new Date().toISOString(), ex = Object.fromEntries(D.base.map(r => [r._k, r])), seen = {};
+  const before = new Set(Object.keys(groups())); const writes = []; let nuevos = 0, act = 0, igual = 0;
+  for (const r of p.rows) { let k = sid(`${r.ticket}_${r.sku}_${r.factura}_${r.unid}`); seen[k] = (seen[k] || 0) + 1; if (seen[k] > 1) k += '_d' + seen[k];
+   const o = ex[k];
+   if (!o) { writes.push({ ...r, _k: k, lote, creado: now, actualizado: now }); nuevos++; }
+   else if (FIELDS.some(([f]) => String(o[f] ?? '') !== String(r[f] ?? ''))) { writes.push({ ...o, ...r, _k: k, loteUlt: lote, actualizado: now }); act++; }
+   else igual++; }
+  msg.textContent = `Guardando ${writes.length} registro(s)…`;
+  await S.putMany('base', writes, (i, n) => { bar.style.width = (i / n * 100) + '%'; msg.textContent = `Guardando ${i} de ${n}…`; });
+  await S.put('lotes', lote, { archivo: file.name.slice(0, 120), hoja: p.sheet, fecha: now, filas: p.rows.length, nuevos, actualizados: act });
+  writes.forEach(w => { const i = D.base.findIndex(x => x._k === w._k); if (i >= 0) D.base[i] = w; else D.base.push(w); });
+  D.lotes.push({ _k: lote, archivo: file.name, hoja: p.sheet, fecha: now, filas: p.rows.length, nuevos, actualizados: act });
+  const nAl = Object.keys(groups()).filter(k => !before.has(k)).length;
+  st.innerHTML = `<div class="sum"><b>Carga consolidada: ${esc(file.name)}</b> (hoja ${esc(p.sheet)})<br>${p.rows.length} filas leídas · ${nuevos} nuevas · ${act} actualizadas · ${igual} sin cambios${nAl ? ` · <b style="color:var(--red)">${nAl} nueva(s) alarma(s) de posible duplicado</b>` : ''}${p.missing.length ? `<div class="muted">Columnas no encontradas (quedan vacías): ${esc(p.missing.join(', '))}</div>` : ''}</div>`;
+  renderAll();
+ } catch (x) { st.innerHTML = `<div class="err">${esc(x.message || x.code || x)}</div>`; }
+}
+const drop = $('#drop');
+drop.onclick = () => $('#fBase').click(); drop.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); $('#fBase').click(); } };
+$('#fBase').onchange = e => { const f = e.target.files[0]; if (f) upload(f); e.target.value = ''; };
+drop.ondragover = e => { e.preventDefault(); drop.classList.add('over'); }; drop.ondragleave = () => drop.classList.remove('over');
+drop.ondrop = e => { e.preventDefault(); drop.classList.remove('over'); const f = e.dataTransfer.files[0]; if (f) upload(f); };
+
+/* ---------- eventos resolutor ---------- */
+$$('.tabs button').forEach(b => b.onclick = () => { $$('.tabs button').forEach(x => x.classList.toggle('on', x === b)); $$('[data-p]').forEach(p => p.classList.toggle('hide', p.dataset.p !== b.dataset.t)); });
+$('#q').oninput = () => { page = 0; renderBase(); }; $('#flt').onchange = () => { page = 0; renderBase(); };
+$('#pgPrev').onclick = () => { page--; renderBase(); }; $('#pgNext').onclick = () => { page++; renderBase(); };
+$('#aFlt').onchange = renderAlarmas; $('#dMes').onchange = renderDash; $('#eq').oninput = renderEvid; $('#eFlt').onchange = renderEvid;
+$('#nuevo').onclick = () => editRow(null);
+document.addEventListener('click', async e => {
+ const t = e.target.closest('[data-ed],[data-dl],[data-dlote],[data-asave],[data-ev]'); if (!t || ROLE !== 'resolutor') return;
+ if (t.dataset.ed) return editRow(t.dataset.ed);
+ if (t.dataset.ev) return openEv(t.dataset.ev);
+ if (t.dataset.dl) { const r = D.base.find(x => x._k === t.dataset.dl); if (!r || !(await ask('Eliminar registro', `Ticket ${r.ticket} · ${r.material} · factura ${r.factura}.`, 'Eliminar'))) return;
+  try { await S.del('base', r._k); D.base = D.base.filter(x => x !== r); renderAll(); toast('Registro eliminado'); } catch (x) { toast('No se pudo eliminar: ' + (x.message || x.code)); } return; }
+ if (t.dataset.dlote) { const l = D.lotes.find(x => x._k === t.dataset.dlote); const ids = D.base.filter(r => r.lote === l._k).map(r => r._k);
+  if (!(await ask('Eliminar carga', `Se eliminarán ${ids.length} registro(s) que entraron con "${l.archivo}". Los registros que ya existían antes de esa carga se conservan.`, 'Eliminar carga'))) return;
+  try { await S.delMany('base', ids, (i, n) => toast(`Eliminando ${i} de ${n}…`)); await S.del('lotes', l._k); D.base = D.base.filter(r => r.lote !== l._k); D.lotes = D.lotes.filter(x => x !== l); renderAll(); toast('Carga eliminada'); } catch (x) { toast('Error: ' + (x.message || x.code)); } return; }
+ if ('asave' in t.dataset) { const c = t.closest('[data-ak]'), k = c.dataset.ak; const n = { estado: c.querySelector('select').value, nota: c.querySelector('input').value.trim(), fecha: new Date().toISOString() };
+  try { await S.put('alarmas', k, n); D.alarmas[k] = { ...n, _k: k }; renderAll(); toast('Alarma actualizada'); } catch (x) { toast('No se pudo guardar: ' + (x.message || x.code)); } }
+});
+document.addEventListener('keydown', e => { if (e.key === 'Enter' && e.target.matches?.('.ev[data-ev]')) openEv(e.target.dataset.ev); });
+$('#vaciar').onclick = async () => { if (!D.base.length) return toast('La base ya está vacía');
+ if (!(await ask('Vaciar toda la base', `Se eliminarán los ${D.base.length} registros y el historial de cargas. Las evidencias de clientes se conservan.`, 'Vaciar base', 'ELIMINAR'))) return;
+ try { await S.delMany('base', D.base.map(r => r._k), (i, n) => toast(`Eliminando ${i} de ${n}…`)); await S.delMany('lotes', D.lotes.map(l => l._k)); D.base = []; D.lotes = []; renderAll(); toast('Base vaciada'); } catch (x) { toast('Error: ' + (x.message || x.code)); } };
+async function exportar(){
+ if (!window.XLSX) return toast('No cargó el generador de Excel. Revise su conexión.');
+ const gs = groups(), ev = evByTicket(), byT = {}; D.base.forEach(r => byT[r.ticket] ??= r);
+ const evRows = D.evid.map(e => { const r = byT[e.ticket] || {}, rep = D.base.filter(x => String(x.ticket) === String(e.ticket)).reduce((a, x) => a + (Number(x.unid) || 0), 0);
+  return { 'Ticket': e.ticket, 'Estado': (EST[e.estado] || [e.estado])[0], 'Cliente': r.cliente || e.cliente || '', 'Código cliente (POC)': r.poc || '', 'Factura': [...new Set(D.base.filter(x => String(x.ticket) === String(e.ticket)).map(x => x.factura))].join(', '),
+   'Declarado por cliente': (e.items || []).map(i => i.pres + ' x ' + i.cant).join('; '), 'Total declarado': e.total, 'Total ticket original': rep, 'Diferencia': (Number(e.total) || 0) - rep,
+   'Supervisor': r.supervisor || '', 'Ruta': r.ruta || '', 'Empresa': r.empresa || '', 'Zona': r.zona || '', 'Alertas': evFlags(e).map(f => f[0]).join('; '),
+   'Teléfono': e.tel || '', 'Comentario cliente': e.com || '', 'Nota resolutor': e.nota || '', 'Enviado': fmtDT(e.creado), 'Revisado': fmtDT(e.revisado), 'Foto factura': e.fotos?.fac ? e.fotos.fac.metodo : '', 'Foto botellas': e.fotos?.bot ? e.fotos.bot.metodo : '' }; });
+ const bRows = D.base.map(r => { const o = {}; FIELDS.forEach(([k, l]) => o[l] = r[k]); o['Alarma duplicado'] = gs[dupKey(r)] ? (D.alarmas[sid(dupKey(r))]?.estado || 'Pendiente') : ''; o['Estado evidencia'] = ev[r.ticket] ? (EST[ev[r.ticket].at(-1).estado] || [''])[0] : 'Sin evidencia'; return o; });
+ const aRows = Object.entries(gs).flatMap(([k, rs]) => rs.map(r => ({ 'Factura': r.factura, 'POC': r.poc, 'Unidades': r.unid, 'Ticket': r.ticket, 'Cliente': r.cliente, 'Material': r.material, 'Estado alarma': D.alarmas[sid(k)]?.estado || 'Pendiente', 'Nota': D.alarmas[sid(k)]?.nota || '' })));
+ const cnt = k => D.evid.filter(e => e.estado === k);
+ const res = [{ 'Indicador': 'Evidencias recibidas', 'Casos': D.evid.length, 'Botellas': D.evid.reduce((a, e) => a + (Number(e.total) || 0), 0) }, ...Object.entries(EST).map(([k, [l]]) => ({ 'Indicador': l, 'Casos': cnt(k).length, 'Botellas': cnt(k).reduce((a, e) => a + (Number(e.total) || 0), 0) })), { 'Indicador': 'Registros en base', 'Casos': D.base.length, 'Botellas': D.base.reduce((a, r) => a + (Number(r.unid) || 0), 0) }];
+ const wb = XLSX.utils.book_new(); const add = (rows, n) => XLSX.utils.book_append_sheet(wb, XLSX.utils.json_to_sheet(rows.length ? rows : [{ '': 'Sin datos' }]), n);
+ add(res, 'Resumen'); add(evRows, 'Evidencias'); add(bRows, 'Base'); add(aRows, 'Alarmas duplicado');
+ const data = XLSX.write(wb, { bookType: 'xlsx', type: 'array' }), filename = `validador-cd-rimac-${today(new Date())}.xlsx`;
+ if (S.mode === 'artifact') { const dl = await window.claude.use('downloads'); if (!dl) return toast('La descarga no está disponible en esta vista.');
+  try { await dl.save({ filename, data: new Blob([data]) }); } catch (x) { if (x?.code !== 'declined') toast('No se pudo descargar: ' + (x.message || x.code)); } return; }
+ const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([data], { type: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet' })); a.download = filename; document.body.appendChild(a); a.click(); a.remove();
+}
+$('#exp').onclick = exportar; $('#expX').onclick = exportar;
+$('#fPw').addEventListener('submit', async e => { e.preventDefault(); const c = $('#nPwC').value.trim(), r = $('#nPwR').value.trim();
+ if (!c && !r) return toast('Escriba al menos una clave nueva'); if ((c && c.length < 6) || (r && r.length < 6)) return toast('Use al menos 6 caracteres');
+ await loadCfg(); const n = { cliente: CFG?.cliente || await hash(DEF_PW.cliente), resolutor: CFG?.resolutor || await hash(DEF_PW.resolutor) };
+ if (c) n.cliente = await hash(c); if (r) n.resolutor = await hash(r);
+ try { await S.put('cfg', 'claves', n); CFG = n; $('#nPwC').value = ''; $('#nPwR').value = ''; renderAll(); toast('Claves actualizadas'); } catch (x) { toast('No se pudo guardar: ' + (x.message || x.code)); } });
+
+/* ---------- inicio ---------- */
+(async () => {
+ const tm = setTimeout(() => { if (!S) $('#modo').textContent = 'Sin conexión a la base'; }, 10000);
+ try { S = await initStore(); } catch (x) { S = null; console.error(x); toast('No se pudo conectar con la base: ' + (x.message || x.code || x)); }
+ clearTimeout(tm);
+ $('#modo').textContent = S ? S.label : 'Base no disponible';
+ if (S) { await loadCfg(); const r = ss('vcd-role'); if (r === 'cliente' || r === 'resolutor') enter(r); }
+})();
+}
+</script>
+</body>
+</html>
